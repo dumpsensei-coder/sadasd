@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka+One&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    -webkit-tap-highlight-color: transparent;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: 'Fredoka One', cursive;
+    background: #1a1a2e;
+    touch-action: none;
+}
+
+.home {
+    background: linear-gradient(135deg, #16213e 0%, #0f3460 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.menu {
+    text-align: center;
+    width: 90%;
+}
+
+h1 {
+    font-size: 15vw;
+    color: white;
+    text-shadow: 0 0 20px #e94560, 4px 4px 0px #333;
+    margin-bottom: 30px;
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.btn {
+    display: block;
+    padding: 20px;
+    background: #e94560;
+    color: white;
+    text-decoration: none;
+    font-size: 8vw;
+    border-radius: 50px;
+    border-bottom: 6px solid #950740;
+    transition: transform 0.1s;
+}
+
+.btn:active {
+    transform: translateY(4px);
+    border-bottom-width: 2px;
+}
+
+#ui-layer {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 10;
+}
+
+#musicToggle {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid white;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Fredoka One', cursive;
+    backdrop-filter: blur(5px);
+}
+
+.skin-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.skin {
+    width: 100%;
+    aspect-ratio: 1/1;
+    background: rgba(255,255,255,0.1);
+    border: 2px solid #e94560;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+#game {
+    display: block;
+}
+
+#gameOver {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(10px);
+    display: none;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+#gameOver.active {
+    display: flex;
+}
+
+.game-over-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 30px;
+    text-align: center;
+    color: white;
+    width: 85%;
+}
+#startOverlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.9);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 200;
+}
+
+#musicToggle {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid white;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: 'Fredoka One', cursive;
+    backdrop-filter: blur(5px);
+    transition: 0.3s;
+}
+
+#musicToggle.on {
+    background: #e94560;
+    border-color: #ff9800;
+}

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Shop - JoyJoy Bird</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+    <div class="menu">
+        <h1>Pili na po</h1>
+        <div class="skin-grid">
+            <img src="bird.png" class="skin" onclick="selectSkin('bird.png')">
+            <img src="Bird1.png" class="skin" onclick="selectSkin('Bird1.png')">
+            <img src="bird3.jpg" class="skin" onclick="selectSkin('bird3.jpg')">
+        </div>
+        <br>
+        <a href="index.html" class="btn back-btn">BACK</a>
+    </div>
+
+    <script>
+        function selectSkin(skin){
+            localStorage.setItem("selectedBird", skin);
+            alert("Skin Selected!");
+        }
+    </script>
+</body>
+</html>

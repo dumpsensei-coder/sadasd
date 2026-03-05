@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Playing BirdBox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <audio id="bgMusic" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="ui-layer">
+        <button id="musicToggle">🎵 Music: OFF</button>
+    </div>
+
+    <div id="startOverlay">
+        <div class="game-over-card">
+            <h1 style="font-size: 10vw;">GNABA?</h1>
+            <p>RG ta karon guys ha mga 11</p>
+            <br>
+            <button class="btn" id="startBtn">START</button>
+        </div>
+    </div>
+
+    <canvas id="game"></canvas>
+    <div id="gameOver"></div>
+    <script src="game.js"></script>
+</body>
+</html>
